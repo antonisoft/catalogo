@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Marca Q' ONDA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Variables y Configuración Base */
+        :root {
+            --color-turquesa: #008080; /* Color Principal */
+            --color-maiz: #FFCB05; /* Color de Acento (Calidez) */
+            --color-tierra: #A52A2A; /* Color de Marca/Contraste */
+            --color-selva: #2E8B57; /* Color de Impacto/Sostenibilidad */
+            --color-dark: #1f2937; /* Gris Oscuro */
+        }
+
+        body {
+            background-color: #f7f7f7;
+            font-family: 'Open Sans', sans-serif;
+            color: var(--color-dark);
+        }
+        
+        /* Contenedor principal para centrar */
+        .catalog-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0;
+            background-color: #ffffff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Estilos de Marca */
+        .brand-text {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            color: var(--color-dark);
+            letter-spacing: 2px;
+            line-height: 1;
+        }
+
+        .section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 2.25rem; /* text-4xl */
+            color: var(--color-tierra);
+            border-bottom: 4px solid var(--color-maiz);
+            padding-bottom: 0.5rem;
+            margin-bottom: 2rem;
+            display: inline-block;
+        }
+
+        .product-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 1.75rem;
+            }
+            .product-card img {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="catalog-container">
+
+    <!-- SECCIÓN 1: CABECERA DE ALTO IMPACTO (BRANDING) -->
+    <header class="bg-white p-6 border-b-8 border-b-[var(--color-turquesa)] shadow-lg">
+        <div class="flex flex-col md:flex-row items-center justify-between max-w-6xl mx-auto">
+            <div class="flex items-center space-x-4 mb-4 md:mb-0">
+                <!-- Logo Q' ONDA Real -->
+                <img src="Q ONDA.png" class="w-16 h-16 rounded-full shadow-md p-1 border-4 border-[var(--color-maiz)]">
+                <div class="text-left">
+                    <h1 class="brand-text text-5xl text-[var(--color-turquesa)]">Q' ONDA</h1>
+                    <p class="text-xs font-semibold uppercase tracking-widest text-[var(--color-tierra)] mt-1">
+                        PROYECTO DE INNOVACIÓN ABIERTA
+                    </p>
+                </div>
+            </div>
+            
+            <p class="text-sm italic text-gray-600 text-center md:text-right max-w-xs">
+                Revalorización cultural y diseño colaborativo en la moda juvenil nicaragüense.
+            </p>
+        </div>
+    </header>
+
+    <!-- SECCIÓN 2: LA COLECCIÓN (PROTOTIPOS CLAVE) -->
+    <section class="py-12 px-6 md:px-12 bg-gray-50">
+        <div class="text-center">
+            <h2 class="section-title">La Colección Completa</h2>
+            <p class="text-lg text-gray-700 mb-10 max-w-3xl mx-auto">
+                Una variedad de diseños inspirados en nuestra cultura, creados con amor por Nicaragua y validados por la juventud.
+            </p>
+        </div>
+        
+        <!-- Grid de Productos: 3 columnas -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Producto 1: Crop Top Guardabarranco (Versión 1) -->
+            <div class="product-card">
+                <img src="crop top 1.png" alt="Crop Top Guardabarranco" onerror="this.onerror=null; this.src='https://placehold.co/400x300/e0f2f1/008080?text=Crop+Top+Guardabarranco';" loading="lazy">
+                <div class="p-4 text-center">
+                    <h3 class="font-bold text-xl text-[var(--color-turquesa)] mb-1">CROP TOP LIBERTAD</h3>
+                    <p class="text-sm text-gray-600">Con el arte del Guardabarranco. Versión original.</p>
+                </div>
+            </div>
+
+            <!-- Producto 2: Camisola Jocote y Chile (Versión 1) -->
+            <div class="product-card">
+                <img src="crop top 2.png" alt="Camisola de Jocote y Chile" onerror="this.onerror=null; this.src='https://placehold.co/400x300/fff3e0/FFCB05?text=Camisola+Jocote+y+Chile';" loading="lazy">
+                <div class="p-4 text-center">
+                    <h3 class="font-bold text-xl text-[var(--color-turquesa)] mb-1">CAMISOLA SABOR</h3>
+                    <p class="text-sm text-gray-600">Patrón tropical con elementos de la jerga local.</p>
+                </div>
+            </div>
+
+            <!-- Producto 3: Hoodie Guardabarranco -->
+            <div class="product-card">
+                <img src="hodiies.png" alt="Hoodie con Guardabarranco" onerror="this.onerror=null; this.src='https://placehold.co/400x300/ffebee/A52A2A?text=Hoodie+Guardabarranco';" loading="lazy">
+                <div class="p-4 text-center">
+                    <h3 class="font-bold text-xl text-[var(--color-turquesa)] mb-1">HOODIE RAÍZ</h3>
+                    <p class="text-sm text-gray-600">Comodidad urbana con diseño exclusivo de ave nacional.</p>
+                </div>
+            </div>
+
+            <!-- Producto 4: Crop Top Versión 2 (Nueva Inserción) -->
+            <div class="product-card">
+                <img src="CAMISOLAS.png" alt="Crop Top Diseño Minimalista" onerror="this.onerror=null; this.src='https://placehold.co/400x300/e6fff9/A52A2A?text=Crop+Top+Minimal';" loading="lazy">
+                <div class="p-4 text-center">
+                    <h3 class="font-bold text-xl text-[var(--color-turquesa)] mb-1">CAMISOLAS</h3>
+                    <p class="text-sm text-gray-600">Corte moderno con enfoque minimalista y colores basico.</p>
+                </div>
+            </div>
+            
+            <!-- Producto 5: Camisola Versión 2 (Nueva Inserción) -->
+            <div class="product-card">
+                <img src="camisolas 2.png" alt="Camisola Diseño Geométrico" onerror="this.onerror=null; this.src='https://placehold.co/400x300/e8f5e9/2E8B57?text=Camisola+Geometrica';" loading="lazy">
+                <div class="p-4 text-center">
+                    <h3 class="font-bold text-xl text-[var(--color-turquesa)] mb-1">CAMISOLA ONDA</h3>
+                    <p class="text-sm text-gray-600">Diseño geométrico inspirado en una gastronomia animada.</p>
+                </div>
+            </div>
+            
+            <!-- Producto 6: Hoodie (Repetido como ejemplo de expansión) -->
+            <div class="product-card">
+                <img src="hodiies.png" alt="Hoodie con Guardabarranco - Alternativa" onerror="this.onerror=null; this.src='https://placehold.co/400x300/ffeeff/008080?text=HOODIE+CLÁSICO';" loading="lazy">
+                <div class="p-4 text-center">
+                    <h3 class="font-bold text-xl text-[var(--color-turquesa)] mb-1">HOODIE CLÁSICO</h3>
+                    <p class="text-sm text-gray-600">El diseño más popular en un color alternativo.</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: PALETA DE COLORES Y CONCEPTO -->
+    <section class="py-12 px-6 md:px-12 bg-white">
+        <h2 class="section-title text-center mx-auto">Identidad de Marca</h2>
+        
+        <div class="flex flex-wrap md:flex-nowrap gap-8 justify-center items-start">
+            
+            <!-- Paleta de Colores -->
+            <div class="w-full md:w-1/3 p-6 border-4 border-[var(--color-maiz)] rounded-xl shadow-lg">
+                <h3 class="font-bold text-xl text-[var(--color-tierra)] mb-4">Paleta Cromática</h3>
+                <p class="text-sm text-gray-700 mb-4">Colores que representan la biodiversidad y riqueza cultural de Nicaragua.</p>
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="font-semibold">Turquesa (#008080)</span>
+                        <div class="w-12 h-6 rounded-md bg-[var(--color-turquesa)] border border-gray-300"></div>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="font-semibold">Amarillo Maíz (#FFCB05)</span>
+                        <div class="w-12 h-6 rounded-md bg-[var(--color-maiz)] border border-gray-300"></div>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="font-semibold">Rojo Tierra (#A52A2A)</span>
+                        <div class="w-12 h-6 rounded-md bg-[var(--color-tierra)] border border-gray-300"></div>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="font-semibold">Verde Selva (#2E8B57)</span>
+                        <div class="w-12 h-6 rounded-md bg-[var(--color-selva)] border border-gray-300"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Concepto de Marca -->
+            <div class="w-full md:w-2/3 p-6 bg-gray-50 rounded-xl border-l-8 border-l-[var(--color-turquesa)] shadow-md">
+                <h3 class="font-bold text-xl text-[var(--color-turquesa)] mb-4">Concepto Central</h3>
+                <p class="text-base mb-4">
+                    **Q' ONDA** es más que una marca, es un movimiento. Nace del saludo amigable nicaragüense y se transforma en moda urbana que celebra la identidad (volcanes, guardabarrancos, jerga).
+                </p>
+                <div class="flex space-x-4 text-gray-700 text-sm">
+                    <p><i class="fa-solid fa-earth-americas text-[var(--color-maiz)] mr-1"></i> Identidad Local</p>
+                    <p><i class="fa-solid fa-street-view text-[var(--color-maiz)] mr-1"></i> Estilo Urbano Juvenil</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4: METODOLOGÍA E IMPACTO -->
+    <section class="py-12 px-6 md:px-12 bg-[var(--color-dark)] text-white">
+        <h2 class="section-title text-center mx-auto text-white" style="border-bottom-color: var(--color-turquesa);">Nuestro Compromiso</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <!-- Metodología Abierta -->
+            <div>
+                <h3 class="font-bold text-xl text-[var(--color-maiz)] mb-4"><i class="fa-solid fa-lightbulb mr-2"></i> Diseño Colaborativo</h3>
+                <div class="space-y-4 text-sm">
+                    <div class="flex items-start space-x-3">
+                        <i class="fa-solid fa-users-viewfinder text-[var(--color-turquesa)] mt-1"></i>
+                        <p><span class="font-bold">Co-Creación:</span> Diseño directo con artistas y consumidores locales para asegurar autenticidad.</p>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <i class="fa-solid fa-laptop-code text-[var(--color-turquesa)] mt-1"></i>
+                        <p><span class="font-bold">Proceso Digital:</span> Validación y feedback interactivo continuo a través de plataformas online.</p>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <i class="fa-solid fa-chart-line text-[var(--color-turquesa)] mt-1"></i>
+                        <p><span class="font-bold">Validación:</span> 90% de aceptación del mercado meta en la fase de prototipos.</p>
+                    </div>
+                </div>
+            </div>
+
+            
+    </section>
+
+    <!-- SECCIÓN 5: INVERSIÓN Y CONTACTO (FOOTER) -->
+    <footer class="py-10 px-6 md:px-12 bg-gray-200">
+        <div class="text-center mb-8">
+            <h3 class="section-title text-center mx-auto text-[var(--color-dark)]">Únete a la ONDA</h3>
+            <p class="text-2xl font-black text-[var(--color-tierra)] mt-4 mb-2"></p>
+            <p class="text-sm text-gray-700 max-w-lg mx-auto">
+                Moda urbana con propósito. Diseñada con Nicaragua, producida con conciencia.
+            </p>
+            
+        </div>
+        
+        <div class="text-center pt-6 border-t border-gray-300">
+            <p class="text-sm text-gray-600">Para consultas y alianzas:</p>
+            <p class="font-bold text-lg text-[var(--color-dark)] mt-1">Equipo Q' ONDA</p>
+        </div>
+    </footer>
+
+</div>
+
+</body>
+</html>
